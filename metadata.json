@@ -1,0 +1,6 @@
+{
+  "name": "Smart Monthly Planner AI – 2026-27",
+  "description": "अध्ययन निष्पत्ती आधारित मासिक नियोजन प्रणाली — महाराष्ट्र राज्य शालेय शिक्षण विभाग (इयत्ता १ ते ८, सर्व विषय)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

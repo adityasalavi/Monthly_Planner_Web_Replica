@@ -1,0 +1,8 @@
+{
+  "appId": "com.adityasalavi.monthlyplanner",
+  "appName": "मासिक नियोजन",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
