@@ -127,7 +127,7 @@ async function getOcrWorker(onStatus?: (message: string) => void) {
       workerPath: '/ocr/worker.min.js',
       corePath: '/ocr/',
       langPath: '/ocr/lang-data/',
-      gzip: true,
+      gzip: false,
     }).catch((error: unknown) => {
       ocrWorkerPromise = undefined;
       throw error;

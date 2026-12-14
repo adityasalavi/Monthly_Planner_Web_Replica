@@ -36,6 +36,6 @@ OCR_LANG_DIR.mkdir(parents=True, exist_ok=True)
 for language in ("eng", "mar"):
     url = (
         "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/"
-        f"{language}.traineddata.gz"
+        f"{language}.traineddata"
     )
-    urlretrieve(url, OCR_LANG_DIR / f"{language}.traineddata.gz")
+    urlretrieve(url, OCR_LANG_DIR / f"{language}.traineddata")
