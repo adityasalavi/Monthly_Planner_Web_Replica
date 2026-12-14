@@ -3,6 +3,9 @@ apply plugin: 'com.android.application'
 android {
     namespace "com.adityasalavi.monthlyplanner"
     compileSdk rootProject.ext.compileSdkVersion
+    androidResources {
+        noCompress += ['onnx', 'wasm', 'traineddata']
+    }
     defaultConfig {
         applicationId "com.adityasalavi.monthlyplanner"
         minSdkVersion rootProject.ext.minSdkVersion
